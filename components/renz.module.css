@@ -1,0 +1,60 @@
+.brand {
+  display: flex;
+  align-items: center;
+  object-fit: contain;
+  gap: 8px;
+  background-color: var(--card-background);
+  border-radius: 8px;
+  padding: 6px 12px;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: var(--primary-color);
+}
+
+.img{
+  width: 100%;
+  height: 100%;
+  width: 28px;        /* Restricts the width so it fits cleanly */
+  height: 28px;       /* Keeps it perfectly square */
+  object-fit: contain;
+  transition: filter 0.3s ease; /* Makes the light/dark transition smooth */
+  
+  /* 2. FIX THE DEFAULT COLOR (Dark Theme First): 
+     Since the website loads in dark theme first, we invert the black PNG to make it pure white */
+  filter: invert(1);
+}
+  /* 3. FIX THE TOGGLE COLOR (Light Theme):
+   When your toggle injects the light theme class, we flip the image back to its original black color */
+:global([data-theme="light"]) .img {
+  filter: invert(0); /* Returns the logo back to sharp black text color */
+}
+
+.text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-left: 4px;
+}
+
+.animatedPath {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+

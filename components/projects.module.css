@@ -1,0 +1,229 @@
+.projects {
+  min-height: 100%;
+  background-color: var(--background-color);
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.projects .container {
+  max-width: 12000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.projectCard {
+  background-color: var(--card-background);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  transition: all 0.3s ease;
+  
+}
+
+.projectCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px var(--shadow-color-hover);
+}
+
+.projectImage {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.projectImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+.projectCard:hover .projectImage img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(81, 81, 81, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.projectCard:hover .overlay {
+  opacity: 1;
+}
+
+.viewBtn {
+  padding: 12px 24px;
+  background-color: var(--primary-color);
+  opacity: 75%;
+  color: white;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.viewBtn:hover {
+  background-color: var(--accent-color);
+  color: white;
+  border-color: #f4f0e6;
+  transform: translateY(-3px);
+}
+
+.projectInfo {
+  padding: 25px;
+}
+
+.category {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-weight: 500;
+  background-color: rgba(108, 99, 255, 0.1);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.title {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.description {
+  font-size: 0.95rem;
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+/* Fullscreen background overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Keeps the popup completely on top of everything else */
+  padding: 20px;
+}
+
+/* The card popup window container */
+.modalContent {
+  background-color: var(--card-background, #1a1a1a);
+  border-radius: 15px;
+  max-width: 800px;
+  width: 100%;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Close button 'X' in the top right corner */
+.closeBtn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: var(--text-color, #fff);
+  font-size: 32px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.closeBtn:hover {
+  color: var(--primary-color);
+}
+
+.modalTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-color, #fff);
+  margin-bottom: 5px;
+}
+
+.modalDescription {
+  color: var(--text-color, #aaa);
+  opacity: 0.8;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+/* THE HORIZONTAL SCROLLER FOR THE IMAGES */
+.modalImageSlider {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 15px;
+  -webkit-overflow-scrolling: touch; /* Smooth swiping on mobile devices */
+}
+
+/* Forces each individual image inside the modal to scale nicely */
+.modalImg {
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain; /* Prevents banner graphics from being clipped or cropped */
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  border-radius: 8px;
+}
+
+/* Little UI indicator text beneath the track */
+.scrollHint {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-color, #666);
+  opacity: 0.6;
+  margin-top: 10px;
+}
+
+/* Custom minimal scrollbar style for desktop navigation */
+.modalImageSlider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.modalImageSlider::-webkit-scrollbar-thumb {
+  background: var(--primary-color, #444);
+  border-radius: 10px;
+}
+
+网络.modalImageSlider::-webkit-scrollbar-track {
+  background: transparent;
+}

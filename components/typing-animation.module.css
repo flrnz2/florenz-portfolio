@@ -1,0 +1,23 @@
+.typingText {
+  display: inline;
+  position: relative;
+}
+
+.cursor {
+  display: inline-block;
+  margin-left: 2px;
+  opacity: 1;
+  color: var(--primary-color);
+  font-weight: 700;
+  animation: blink-animation 1s step-end infinite;
+}
+
+@keyframes blink-animation {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
