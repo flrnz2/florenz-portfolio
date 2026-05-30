@@ -10,8 +10,7 @@
 
 .container {
   width: 100%;
-  max-width: max-content;
-  white-space: nowrap;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -53,10 +52,12 @@
 .textContent p {
   font-size: 1.2rem;
   line-height: 1.6;
+  max-width: 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
   color: var(--dark-gray);
   text-justify: inter-word;
   text-align: justify;
-  hyphens: auto;
 }
 
 .imageContent {

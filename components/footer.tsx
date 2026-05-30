@@ -6,25 +6,8 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.content}>
-          <div className={styles.logo}>
-            <KarylleBrand />
-          </div>
           <div className={styles.copyright}>
-            &copy; {new Date().getFullYear()} Kristina Karylle Nemenzo. All Rights Reserved.
-          </div>
-          <div className={styles.social}>
-            <a href="#" className={styles.socialIcon}>
-              📘
-            </a>
-            <a href="#" className={styles.socialIcon}>
-              📸
-            </a>
-            <a href="#" className={styles.socialIcon}>
-              📱
-            </a>
-            <a href="#" className={styles.socialIcon}>
-              📝
-            </a>
+            &copy; {new Date().getFullYear()} Florenz Elarcosa. All Rights Reserved.
           </div>
         </div>
       </div>

@@ -60,9 +60,8 @@ export default function Projects() {
         "/pubmats/Career Week Seminar 2026.jpg?height=300&width=400",
         "/pubmats/Eid_l Fitr Mubarak 2026 op2.jpg?height=300&width=400",
         "/pubmats/Holy Monday opt2.jpg?height=300&width=400",
-        "/pubmats/NaMMAT.jpg?height=300&width=400",
-        
-
+        "/pubmats/dmma alumni cup.jpg?height=300&width=400",
+        "/pubmats/NaMMAT.jpg?height=300&width=400"
 
       ],
       description:
@@ -92,8 +91,7 @@ export default function Projects() {
                   <button 
                     onClick={() => setActiveProject(project)} 
                     className={styles.viewBtn}
-                    type="button"
-                  >
+                    type="button">
                     View Project
                   </button>
                 </div>

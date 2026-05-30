@@ -1,7 +1,7 @@
 :root {
   --primary-color: #ff5c1a;
   --secondary-color: #ff6584;
-  --accent-color: #ff8040;
+  --accent-color: rgb(255, 128, 64);
   --background-color: #f4f0e6;
   --card-background: #fdfbf7;
   --text-color: #333333;

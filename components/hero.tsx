@@ -22,10 +22,10 @@ export default function Hero() {
             </h1>
             <h2>Graphics Designer</h2>
             <p>
-              Creative graphic designer passionate about turning ideas into bold,<br/>
-              eye-catching visuals. I specialize in branding, digital art,<br/>
-              social media designs, and creative content that helps <br/>
-              businesses and individuals stand out. Explore my projects <br/>
+              Creative graphic designer passionate about turning ideas into bold,
+              eye-catching visuals. I specialize in branding, digital art,
+              social media designs, and creative content that helps 
+              businesses and individuals stand out. Explore my projects 
               and discover designs crafted with creativity, detail, and purpose.
             </p>
           </div>
